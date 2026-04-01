@@ -1,0 +1,2 @@
+mode=dev
+version=1.0
