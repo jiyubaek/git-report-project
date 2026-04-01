@@ -1,2 +1,2 @@
-mode=dev
-version=1.0
+mode=production
+version=1.1
